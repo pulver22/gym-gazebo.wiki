@@ -56,7 +56,7 @@ echo "## Sophus installed ##\n"
 
 
 
-*Install gym-gazebo
+* Install gym-gazebo
 ```
 cd
 git clone https://github.com/erlerobot/gym-gazebo
@@ -64,7 +64,7 @@ cd gym-gazebo
 sudo pip install -e .
 ```
 
-*Before running bash files:
+* Before running bash files:
 ```
 open gym-gazebo/gym_gazebo/envs/installation/gazebo.repos
 and change by copy-pasting

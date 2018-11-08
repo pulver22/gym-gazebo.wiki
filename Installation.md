@@ -64,10 +64,10 @@ cd gym-gazebo
 sudo pip install -e .
 ```
 
-* Before running bash files:
+* Before running bash files:]
+
+Open gym-gazebo/gym_gazebo/envs/installation/gazebo.repos and change/add the following (if not like in the current wikipage) :
 ```
-open gym-gazebo/gym_gazebo/envs/installation/gazebo.repos
-and change by copy-pasting
   ar_track_alvar:
     type: git
     url: https://github.com/sniekum/ar_track_alvar

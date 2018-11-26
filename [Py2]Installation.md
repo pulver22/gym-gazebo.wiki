@@ -1,6 +1,6 @@
-## IMPORTANT: The code contained in this repository works only FOR PYTHON 2.
+## Installation
 
-* Install ROS Kinetic Dependencies:
+* **Install ROS Kinetic Dependencies**:
 ```
 sudo pip install rospkg catkin_pkg
 
@@ -30,7 +30,7 @@ ros-kinetic-navigation
 ```
 
 
-*  Install Python Packages:
+*  **Install Python Packages**:
 ```
 sudo pip install gym
 sudo apt-get install python-skimage
@@ -42,7 +42,7 @@ sudo pip install keras
 
 
 
-* Install Sophus:
+* **Install Sophus**:
 ```cd
 git clone https://github.com/stonier/sophus -b release/0.9.1-kinetic
 cd sophus
@@ -56,7 +56,7 @@ echo "## Sophus installed ##\n"
 
 
 
-* Install gym-gazebo
+* **Install gym-gazebo**
 ```
 cd
 git clone https://github.com/erlerobot/gym-gazebo
@@ -64,7 +64,7 @@ cd gym-gazebo
 sudo pip install -e .
 ```
 
-* Before running bash files:]
+* **Before running bash files:**
 
 Open gym-gazebo/gym_gazebo/envs/installation/gazebo.repos and change/add the following (if not like in the current wikipage) :
 ```
@@ -98,13 +98,13 @@ Open gym-gazebo/gym_gazebo/envs/installation/gazebo.repos and change/add the fol
    version: master
 ```
 
-* In a terminal:
+* **In a terminal**:
 ```
 sudo apt-get install libbluetooth-dev 
 ```
 
 
-* Run bash files:
+* **Run bash files**:
 ```
 cd gym-gazebo/gym_gazebo/envs/installation
 bash setup_kinetic.bash

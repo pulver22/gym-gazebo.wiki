@@ -64,6 +64,12 @@ sudo apt-get install git
 1. spacenav_node not compiling. CATKIN_IGNOREd
 1. wiimote not compiling. CATKIN_IGNOREd
 1. kobuki_qtestsuite not compiling. CATKIN_IGNOREd
+```
+cd ~
+touch gym-gazebo/gym_gazebo/envs/installation/catkin_ws/src/joystick_drivers/spacenav_node/CATKIN_IGNORE
+touch gym-gazebo/gym_gazebo/envs/installation/catkin_ws/src/joystick_drivers/wiimote/CATKIN_IGNORE
+touch gym-gazebo/gym_gazebo/envs/installation/catkin_ws/src/kobuki_desktop/kobuki_qtestsuite/CATKIN_IGNORE
+```
 
 * **Add 3 more packages to the file gazebo.repos locates in ~/gym-gazebo/gym_gazebo/envs. These packages were related to open cv for ros**
 ```

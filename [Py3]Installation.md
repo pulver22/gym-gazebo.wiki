@@ -59,6 +59,13 @@ sudo apt-get install ros-kinetic-ar-track-alvar-msgs
 sudo apt-get install ros-kinetic-sophus
 sudo apt-get install git
 ```
+* **Install and setup**
+```
+cd gym_gazebo/envs/installation
+bash setup_kinetic.bash	
+bash turtlebot_setup.bash
+```
+You will get few errors, address them like the following:
 
 * **CATKIN IGNORE the 3 mentioned packages**
 1. spacenav_node not compiling. CATKIN_IGNOREd

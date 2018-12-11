@@ -21,7 +21,12 @@ sudo apt-get install ros-kinetic-gazebo8-ros-pkgs ros-kinetic-gazebo8-ros-contro
 ```
 pip install opencv-python
 pip install gym
+sudo apt-get install python-skimage
+sudo pip install h5py
+pip install tensorflow-gpu (if you have a gpu if not then just pip install tensorflow) 
+sudo pip install keras
 ```
+
 * **For solving the boost package error related to c make**
 ```
 cd /usr/lib/x86_64-linux-gnu
@@ -59,7 +64,16 @@ sudo apt-get install ros-kinetic-ar-track-alvar-msgs
 sudo apt-get install ros-kinetic-sophus
 sudo apt-get install git
 ```
-* **Install and setup**
+
+* **Install gym-gazebo**
+```
+cd
+git clone https://github.com/erlerobot/gym-gazebo
+cd gym-gazebo
+sudo pip install -e .
+```
+
+* **Setup**
 ```
 cd gym_gazebo/envs/installation
 bash setup_kinetic.bash	

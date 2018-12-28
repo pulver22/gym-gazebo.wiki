@@ -9,7 +9,7 @@ sudo apt-get install python-catkin-tools python3-dev python3-catkin-pkg-modules 
 
 * Create catkin workspace
 ```
-mkdir catkin_workspace
+mkdir -p catkin_workspace/src
 cd catkin_workspace
 catkin init
 ```
